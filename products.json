@@ -30,13 +30,23 @@
     "size": "large"
   },
   {
+    "id": "hat-1796060843149",
+    "name": "The Strawberry Thief",
+    "desc": "Ladies' fedora in ivory fur felt. The underbrim is lined in William Morris Strawberry Thief velvet and bound in taupe grosgrain, with a red satin liner and a taupe bow. Plain on top, wild underneath.",
+    "price": "From €590",
+    "sold": false,
+    "tag": "Made to order · Ladies'",
+    "image": "assets/uploads/1796061021-C480F69A-27D0-4F55-9AC8-C20E0F487FCA.jpg",
+    "size": "large"
+  },
+  {
     "id": "hat-1794160057366",
     "name": "The Kingpin",
     "desc": "Old school gangster fedora. Tear drop crown, asymmetric brim fold, grosgrain band, leather sweat, hand-made liner.",
     "price": "€250 wool, €350 fur",
     "sold": false,
     "tag": "Mobster style",
-    "image": "assets/uploads/1794160155-IMG_0424.jpg",
+    "image": "assets/uploads/1794161159-IMG_0424.jpg",
     "size": "large"
   },
   {
